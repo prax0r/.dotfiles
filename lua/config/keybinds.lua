@@ -11,7 +11,7 @@ vim.keymap.set("n", "<leader>xx", "<cmd>Trouble diagnostics toggle<cr>")
 
 
 vim.keymap.set("n", "<leader>S", function()
-  local count = vim.v.count1
+  local count = vim.v.count
   local cur = vim.fn.line(".")
   local start = cur
   local finish = cur + count - 1
